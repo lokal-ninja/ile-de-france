@@ -7,5 +7,6 @@ city: Cormeilles-en-Parisis
 street: Avenue Foch
 housenumber: "24"
 phone: +33 1 34 50 25 58
-opening_hours: Mo-Fr 09:00-12:30,14:00-18:30
-website: https://centre.auditionsante.fr/cormeilles-en-parisis
+opening_hours: Mo,We 09:00-12:30,14:00-17:30; Tu 09:30-12:30,14:00-18:00; Th-Fr 09:00-12:30,14:00-18:00;
+    Sa-Su off
+website: https://www.auditionsante.fr/centre-auditif/val-d-oise/cormeilles-en-parisis/24-avenue-foch_s_corm/
