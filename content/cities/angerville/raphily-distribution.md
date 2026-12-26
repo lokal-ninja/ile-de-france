@@ -1,5 +1,5 @@
 ---
-title: "RAPHILY DISTRIBUTION"
+title: "Raphily Distribution"
 url: /angerville/raphily-distribution/
 shop: commodité
 ---

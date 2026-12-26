@@ -7,5 +7,6 @@ city: Paris 16e Arrondissement
 street: Rue de Passy
 housenumber: "18"
 phone: ""
-opening_hours: Mo-Sa 08:00-20:45
+opening_hours: Mo-Sa 08:00-20:45; Su 10:00-19:30; 2026 Dec 31 08:00-20:00; 2026 Dec
+    25 off; 2027 Jan 01 off
 website: ""

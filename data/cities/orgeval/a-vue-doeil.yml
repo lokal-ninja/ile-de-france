@@ -7,5 +7,6 @@ city: Orgeval
 street: Rue de la Chapelle
 housenumber: "41"
 phone: ""
-opening_hours: Tu-Sa 09:30-13:00,15:00-19:00; Su 10:30-12:30
+opening_hours: Tu-Sa 09:30-13:00,15:00-19:00; Su 10:30-12:30; 2026 Dec 31 09:30-13:00;
+    2026 Dec 25,2026 Dec 27 off; 2027 Jan 01-03 off
 website: ""

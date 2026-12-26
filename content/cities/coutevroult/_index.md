@@ -1,6 +1,6 @@
 ---
 title: Coutevroult
 url: /coutevroult/
-latitude: 48.855
-longitude: 2.843
+latitude: 48.854
+longitude: 2.84
 ---
